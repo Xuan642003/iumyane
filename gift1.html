@@ -160,8 +160,7 @@ let barX=window.innerWidth/2
 /* di chuyển chuột */
 
 document.addEventListener("mousemove",e=>{
-barX=e.clientX
-bar.style.left=barX+"px"
+moveBar(e.clientX)
 })
 
 /* di chuyển phím */
@@ -169,16 +168,13 @@ bar.style.left=barX+"px"
 document.addEventListener("keydown",e=>{
 
 if(e.key==="ArrowLeft"){
-
-barX-=40
-
+moveBar(barX-40)
 }
 
 if(e.key==="ArrowRight"){
-
-barX+=40
-
+moveBar(barX+40)
 }
+
 
 bar.style.left=barX+"px"
 
